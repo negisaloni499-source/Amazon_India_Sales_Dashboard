@@ -1,4 +1,4 @@
-# Amazon_India_Sales_DashboardAmazon India Sales Analysis & Dashboard
+# Amazon India Sales Analysis & Dashboard
 
 Student: Saloni Negi
 Tool Used: Microsoft Excel
